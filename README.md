@@ -96,11 +96,3 @@ Detailed problem framing and acceptance criteria are in [`docs/requirements.md`]
 
 
 
-cd "C:\Users\gaura\Downloads\arrowstack 2"
-git init
-git branch -M main
-git add .
-git status --short
-git commit -m "Initial commit"
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
